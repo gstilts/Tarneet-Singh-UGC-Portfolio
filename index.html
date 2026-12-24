@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarneet Singh — UGC Creator</title>
+<meta name="description" content="Tarneet Singh is a UGC creator making short-form video for trading and fintech apps and brands.">
+<style>
+  :root{
+    --bg:#0b0d10; --surface:#14181d; --surface-2:#1b2027;
+    --text:#f2f4f7; --muted:#9aa4b2; --line:#262d36;
+    --accent:#3ddc97; --accent-ink:#06281a;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  header{padding:72px 0 40px;text-align:center}
+  .eyebrow{
+    display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);
+    border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:22px;
+    background:var(--surface);
+  }
+  h1{font-size:clamp(40px,8vw,68px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+  .subtitle{font-size:clamp(17px,3.4vw,22px);font-weight:600;color:var(--text);margin-top:14px}
+  .lede{color:var(--muted);max-width:620px;margin:14px auto 0;font-size:16px}
+  .cta-row{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{
+    display:inline-block;text-decoration:none;font-weight:600;font-size:15px;
+    padding:13px 26px;border-radius:999px;transition:transform .15s ease,background .15s ease;
+  }
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{transform:translateY(-1px)}
+  .btn-ghost{background:var(--surface);color:var(--text);border:1px solid var(--line)}
+  .btn-ghost:hover{background:var(--surface-2)}
+
+  .formats{
+    display:flex;gap:8px;justify-content:center;flex-wrap:wrap;
+    margin:44px auto 0;max-width:760px;
+  }
+  .formats span{
+    font-size:13px;color:var(--muted);border:1px solid var(--line);
+    border-radius:999px;padding:6px 14px;background:var(--surface);
+  }
+
+  section.work{padding:56px 0 24px}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:24px}
+  h2{font-size:24px;font-weight:700;letter-spacing:-.01em}
+  .section-head p{color:var(--muted);font-size:14px}
+
+  .grid{
+    display:grid;gap:22px;
+    grid-template-columns:repeat(auto-fill,minmax(230px,1fr));
+  }
+  .card{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  .card video{
+    width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000;
+  }
+  .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .tag{
+    align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.1em;
+    text-transform:uppercase;color:var(--accent);
+    background:rgba(61,220,151,.1);border:1px solid rgba(61,220,151,.35);
+    border-radius:999px;padding:4px 10px;
+  }
+  .card h3{font-size:17px;font-weight:700;line-height:1.3}
+  .card p{color:var(--muted);font-size:14px}
+  .meta{margin-top:auto;padding-top:6px;color:var(--muted);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+
+  .about{padding:56px 0 8px}
+  .about-box{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px;display:grid;gap:28px;
+  }
+  @media(min-width:760px){.about-box{grid-template-columns:1.2fr .8fr}}
+  .about h2{margin-bottom:12px}
+  .about p{color:var(--muted);font-size:15px}
+  .about p + p{margin-top:12px}
+  .services{list-style:none;display:grid;gap:10px;align-content:start}
+  .services li{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:12px 16px;font-size:14px;font-weight:600;
+  }
+  .services li span{display:block;font-weight:400;color:var(--muted);font-size:13px;margin-top:2px}
+
+  .contact{padding:56px 0 72px;text-align:center}
+  .contact h2{font-size:clamp(26px,5vw,36px);margin-bottom:12px}
+  .contact p{color:var(--muted);max-width:520px;margin:0 auto 26px;font-size:15px}
+
+  footer{
+    border-top:1px solid var(--line);padding:28px 0 40px;
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    color:var(--muted);font-size:14px;
+  }
+  footer a{color:var(--text);text-decoration:none;font-weight:600}
+  footer a:hover{color:var(--accent)}
+
+  @media(max-width:560px){
+    header{padding:52px 0 32px}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+    .about-box{padding:24px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">UGC Portfolio</span>
+    <h1>Tarneet Singh</h1>
+    <p class="subtitle">UGC Creator — Trading &amp; Fintech</p>
+    <p class="lede">I make short-form video for apps and brands: talking-head explainers, screen demos, and meme/POV formats built to hold attention in the first three seconds.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:singh.tarneet@gmail.com">Work with me</a>
+      <a class="btn btn-ghost" href="#work">Watch the work</a>
+    </div>
+    <div class="formats">
+      <span>Talking head</span>
+      <span>App demo</span>
+      <span>Screen walkthrough</span>
+      <span>Meme / POV</span>
+      <span>Hook-first edits</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="work" id="work">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <p>Vertical short-form, 9:16</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <video controls preload="metadata" playsinline poster="posters/10-10-ways-to-learn-trading.jpg" src="videos/10-10-ways-to-learn-trading.mp4"></video>
+        <div class="card-body">
+          <span class="tag">Talking Head + Demo</span>
+          <h3>10/10 Ways to Learn Trading</h3>
+          <p>Talking-head cutout over B-roll, walking through a step-by-step learning path before landing on the app demo.</p>
+          <p class="meta">37 sec · Explainer</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <video controls preload="metadata" playsinline poster="posters/chatgpt-plus-invo.jpg" src="videos/chatgpt-plus-invo.mp4"></video>
+        <div class="card-body">
+          <span class="tag">Hook + Screen Demo</span>
+          <h3>ChatGPT + Invo</h3>
+          <p>Graphic hook up top, then a prompt-to-app walkthrough that shows the full workflow on screen.</p>
+          <p class="meta">19 sec · Walkthrough</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <video controls preload="metadata" playsinline poster="posters/opening-tradingview-first-time.jpg" src="videos/opening-tradingview-first-time.mp4"></video>
+        <div class="card-body">
+          <span class="tag">Meme / POV</span>
+          <h3>Opening TradingView for the First Time</h3>
+          <p>Relatable POV format with fast visual punch-ins. No dialogue, all reaction and timing.</p>
+          <p class="meta">8 sec · POV</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <video controls preload="metadata" playsinline poster="posters/friends-get-rich-with.jpg" src="videos/friends-get-rich-with.mp4"></video>
+        <div class="card-body">
+          <span class="tag">Meme / POV</span>
+          <h3>The Friends You&rsquo;re Supposed to Get Rich With</h3>
+          <p>Reaction-driven POV cut with a meme insert. Built for shares and tags in the comments.</p>
+          <p class="meta">11 sec · POV</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="about-box">
+      <div>
+        <h2>What I make</h2>
+        <p>I create native short-form ads and organic-style content for trading, fintech, and consumer apps. Every video is shot vertical, hooked in the first seconds, captioned, and edited to look like it belongs in the feed, not on top of it.</p>
+        <p>I can work from your script and brief, or pitch formats based on what is already performing in your niche.</p>
+      </div>
+      <ul class="services">
+        <li>Talking-head explainers<span>Face to camera, captioned, cut for retention</span></li>
+        <li>App &amp; screen demos<span>Walkthroughs that show the product in use</span></li>
+        <li>Meme / POV formats<span>Relatable hooks built for shares</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Let&rsquo;s make something</h2>
+    <p>Tell me about your product and the format you have in mind, and I will come back with concepts and next steps.</p>
+    <a class="btn btn-primary" href="mailto:singh.tarneet@gmail.com">singh.tarneet@gmail.com</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
+    <span>Tarneet Singh — UGC Creator</span>
+    <a href="mailto:singh.tarneet@gmail.com">singh.tarneet@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+  // Only one video plays at a time.
+  var videos = document.querySelectorAll('video');
+  videos.forEach(function (v) {
+    v.addEventListener('play', function () {
+      videos.forEach(function (other) {
+        if (other !== v && !other.paused) other.pause();
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
