@@ -1,6 +1,6 @@
 # Tarneet Singh — UGC Portfolio
 
-Personal UGC portfolio site for Tarneet Singh, a short-form video creator focused on trading and fintech apps and brands.
+Personal UGC portfolio site for Tarneet Singh, a short-form video creator making general UGC for brands and products.
 
 ## Live site
 
